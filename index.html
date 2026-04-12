@@ -87,6 +87,8 @@ a{color:inherit;text-decoration:none}
 .nav-title{font-family:var(--font-display);font-size:var(--text-lg);font-weight:700;letter-spacing:-.01em}
 .nav-sub{font-size:var(--text-xs);color:var(--color-text-muted);font-family:var(--font-mono)}
 .nav-tabs{display:flex;gap:2px;background:var(--color-surface-offset);border-radius:var(--radius-full);padding:3px;flex-wrap:wrap}
+.burger-btn{display:none;padding:var(--space-2);border-radius:var(--radius-md);color:var(--color-text);cursor:pointer;background:none;border:none}
+.burger-btn svg{display:block}
 .tab-btn{padding:6px 16px;border-radius:var(--radius-full);font-size:var(--text-xs);font-weight:600;color:var(--color-text-muted);transition:all var(--transition);white-space:nowrap}
 .tab-btn:hover{color:var(--color-text)}
 .tab-btn.active{background:var(--color-surface);color:var(--color-text);box-shadow:var(--shadow-sm)}
@@ -306,8 +308,12 @@ a{color:inherit;text-decoration:none}
    RESPONSIVE
    ============================================================ */
 @media(max-width:900px){
-  .nav{padding:var(--space-3) var(--space-4)}
+  .nav{padding:var(--space-3) var(--space-4);flex-wrap:wrap}
   .nav-sub{display:none}
+  .burger-btn{display:block}
+  .nav-tabs{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--color-bg);border-bottom:1px solid var(--color-divider);border-radius:0;padding:var(--space-3) var(--space-4);gap:var(--space-1);box-shadow:var(--shadow-md);z-index:200}
+  .nav-tabs.open{display:flex}
+  .nav-tabs .tab-btn{text-align:left;border-radius:var(--radius-md);padding:10px 14px;font-size:var(--text-sm)}
   .container{padding-inline:var(--space-4)}
   .hero{padding:var(--space-8) var(--space-4) var(--space-6)}
   .charts-grid{grid-template-columns:1fr}
@@ -323,7 +329,6 @@ a{color:inherit;text-decoration:none}
   .macro-footer{flex-direction:column;align-items:flex-start}
 }
 @media(max-width:600px){
-  .nav-tabs .tab-btn{font-size:11px;padding:5px 10px}
   .kpi-grid{grid-template-columns:repeat(2,1fr)}
   .experts-grid{grid-template-columns:1fr}
 }
@@ -340,6 +345,9 @@ a{color:inherit;text-decoration:none}
       <div class="nav-sub">Pundit Predictions · Signal vs Noise</div>
     </div>
   </div>
+  <button class="burger-btn" id="burger-btn" aria-label="Toggle navigation" onclick="document.getElementById('nav-tabs').classList.toggle('open');this.setAttribute('aria-expanded',document.getElementById('nav-tabs').classList.contains('open'))">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
   <div class="nav-tabs" id="nav-tabs">
     <button class="tab-btn active" onclick="showPage('dashboard')">Dashboard</button>
     <button class="tab-btn" onclick="showPage('experts')">Experts</button>
@@ -436,23 +444,23 @@ a{color:inherit;text-decoration:none}
   <div class="insight-grid">
     <div class="insight-card">
       <div class="insight-icon">🏆</div>
-      <div class="insight-title">Tom Lee Leads the Pack</div>
-      <div class="insight-body">Fundstrat's Tom Lee tops the leaderboard with a 60% accuracy rate on his S&P 500 price targets. His bullish 2023–2024 calls on SPX 5,000+ were directionally validated well within 12 months.</div>
+      <div class="insight-title">Druckenmiller Leads, Lee Close Behind</div>
+      <div class="insight-body">Stan Druckenmiller tops the leaderboard at 67% strict accuracy — his AI/NVDA bet and "Darth Vader" inflation warning were defining calls. Tom Lee ranks #2 at 64%, anchored by near-perfect SPX targets in 2023–2024. His main misses: 2022's bullish calls and 2018 Bitcoin predictions.</div>
     </div>
     <div class="insight-card">
       <div class="insight-icon">📉</div>
       <div class="insight-title">Gundlach's Bond King Edge</div>
-      <div class="insight-body">Jeff Gundlach nailed inflation staying above 4% through 2022, called the Fed "behind the curve," and predicted gold to $4,000. His one major miss: the 2024 recession that never came. Win rate: ~80% on macro calls.</div>
+      <div class="insight-body">Jeff Gundlach nailed inflation staying above 4% through 2022, called the Fed "behind the curve," and predicted gold to $4,000 (hit Oct 2025). His notable misses: the 2017 S&P puts, 2020 election call, and 2024 recession that never came. Strict accuracy: 60%.</div>
     </div>
     <div class="insight-card">
       <div class="insight-icon">🎭</div>
-      <div class="insight-title">Druckenmiller's AI Masterstroke</div>
-      <div class="insight-body">Stan Druckenmiller built a massive NVDA position weeks after ChatGPT launched, calling AI "as big as the internet." 6-8x return — but he sold early and publicly called it "a big mistake."</div>
+      <div class="insight-title">Burry's Public vs. Private Paradox</div>
+      <div class="insight-body">Burry's public commentary (crash warnings, "Sell" tweets) has a dismal 15% accuracy. Yet his actual 13F portfolio tells a different story — the Q2 2025 bullish reversal and inflation call in 2021 show a fund manager who trades very differently from how he tweets.</div>
     </div>
     <div class="insight-card">
       <div class="insight-icon">⚡</div>
-      <div class="insight-title">Cathie Wood's ARK Paradox</div>
-      <div class="insight-body">Wood's conviction calls on disruptive tech were early by 2–3 years in several cases. TSLA's eventual rise vindicated the thesis, but timing cost followers 70-80% drawdowns before recovery.</div>
+      <div class="insight-title">Cathie Wood's Early-but-Right Problem</div>
+      <div class="insight-body">Wood's 2015 BTC call (+45,000%) and 2018 Tesla call (+1,043%) were prescient. But her $7K TSLA target, $3.8M BTC target, and 6–8% GDP growth forecast reveal a pattern: bold directional instinct undermined by extreme price targets that rarely land.</div>
     </div>
   </div>
 
@@ -1391,6 +1399,8 @@ function populateExpertFilter() {
 
 /* ── PAGE NAVIGATION ─────────────────────────────────── */
 function showPage(page) {
+  // Close mobile menu on nav
+  document.getElementById('nav-tabs')?.classList.remove('open');
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
   const el = document.getElementById('page-'+page);
