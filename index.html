@@ -370,9 +370,9 @@ a{color:inherit;text-decoration:none}
 <!-- HERO -->
 <div class="hero">
   <div class="container">
-    <div class="hero-eyebrow">Research Dashboard · 10 Experts · 2012–2026 · 10-Year Track Record</div>
+    <div class="hero-eyebrow">Research Dashboard · 10 Experts · 2011–2026</div>
     <h1 class="hero-title">Financial Pundits' Public Predictions<br><span>vs. Actual Market Outcomes</span></h1>
-    <p class="hero-desc">A data-driven audit of 117+ major public predictions made by 10 high-profile market commentators over the last decade, tracked against real outcomes and cross-referenced with actual portfolio moves.</p>
+    <p class="hero-desc">A data-driven audit of 117+ major public predictions made by 10 high-profile market commentators over 15 years — tracked against real outcomes and cross-referenced with actual portfolio moves.</p>
     <div class="hero-badges">
       <span class="badge badge-correct">✓ Correct</span>
       <span class="badge badge-wrong">✗ Wrong</span>
@@ -389,7 +389,7 @@ a{color:inherit;text-decoration:none}
 <div class="container">
 
   <div class="kpi-grid" id="kpi-grid" style="margin-top:var(--space-8)">
-    <div class="kpi-card"><div class="kpi-label">Total Predictions</div><div class="kpi-value" style="color:var(--color-primary)" id="kpi-total">...</div><div class="kpi-sub">2012–2026 tracked</div></div>
+    <div class="kpi-card"><div class="kpi-label">Total Predictions</div><div class="kpi-value" style="color:var(--color-primary)" id="kpi-total">...</div><div class="kpi-sub">2011–2026 tracked</div></div>
     <div class="kpi-card"><div class="kpi-label">Correct</div><div class="kpi-value" style="color:var(--color-success)" id="kpi-correct">...</div><div class="kpi-sub">Within 12-month window</div></div>
     <div class="kpi-card"><div class="kpi-label">Partially Correct</div><div class="kpi-value" style="color:var(--color-warning)" id="kpi-mixed">...</div><div class="kpi-sub">Right thesis, wrong timing</div></div>
     <div class="kpi-card"><div class="kpi-label">Wrong</div><div class="kpi-value" style="color:var(--color-error)" id="kpi-wrong">...</div><div class="kpi-sub">Market moved opposite</div></div>
@@ -560,7 +560,7 @@ a{color:inherit;text-decoration:none}
       <li>Fund return estimates for non-public funds are reconstructed from 13F portfolios, not audited returns</li>
       <li>Public comments may be hedges, misdirection, or genuine beliefs that change rapidly. Context matters</li>
       <li>Some predictions are ambiguous in timeframe. We default to 12 months as the evaluation window</li>
-      <li>This analysis covers 2012-2026, with the deepest coverage from 2016 forward. Early career calls included where documented</li>
+      <li>This analysis covers 2011–2026, with the deepest coverage from 2016 forward — early career calls included where documented</li>
     </ul>
   </div>
 
@@ -602,11 +602,11 @@ a{color:inherit;text-decoration:none}
   </div>
 
   <div class="macro-grid">
-    <a href="https://asymmetricedgebets.substack.com/p/the-physicality-of-intelligence" target="_blank" rel="noopener" class="macro-card macro-featured">
+    <a href="https://asymmetricedgebets.substack.com/p/the-inference-singularity-how-openclaws" target="_blank" rel="noopener" class="macro-card macro-featured">
       <div class="macro-tag">Featured</div>
-      <div class="macro-date">Jan 20, 2026</div>
-      <div class="macro-title">The Physicality of Intelligence: Why Silicon Valley's Next Bottleneck is Copper and Silver</div>
-      <div class="macro-excerpt">The AI revolution has a dirty secret: it runs on rocks. A deep dive into the physical commodities underpinning the intelligence age - and the asymmetric bets hiding in plain sight.</div>
+      <div class="macro-date">Feb 20, 2026</div>
+      <div class="macro-title">The Inference Singularity: How OpenClaw's Viral Rise Signals the End of Cheap Copper and Silver</div>
+      <div class="macro-excerpt">Part 2 of "The Physicality of Intelligence" — OpenClaw crossed 200,000 GitHub stars in 84 days, proving agents are moving from demos to daily life. When millions run inference continuously, the default compute state becomes ambient AI — and the physical commodities feeding that infrastructure become strategic chokepoints.</div>
       <div class="macro-read">Read on Substack →</div>
     </a>
 
@@ -642,13 +642,6 @@ a{color:inherit;text-decoration:none}
       <div class="macro-read">Read on Substack →</div>
     </a>
 
-    <a href="https://asymmetricedgebets.substack.com/p/a-bull-case-for-eth" target="_blank" rel="noopener" class="macro-card">
-      <div class="macro-tag macro-tag-thesis">Thesis</div>
-      <div class="macro-date">Aug 24, 2025</div>
-      <div class="macro-title">A Bull Case for ETH Hitting $50K–$100K in the Next 3–5 Years</div>
-      <div class="macro-excerpt">A data-driven case for Ethereum as the settlement layer of the future U.S. and global economy.</div>
-      <div class="macro-read">Read on Substack →</div>
-    </a>
   </div>
 
   <div class="macro-footer">
@@ -681,6 +674,16 @@ const EXPERTS = [
 
 /* ── PREDICTIONS DATA ────────────────────────────────── */
 const PREDICTIONS = [
+  {expert:'burry', date:'Apr 2011', year:2011, title:'Farmland and hard assets over large-cap equities', quote:'"Large caps aren\'t as cheap as others think. I\'ve bought farmland. Silicon Valley is the only place where pure capitalism exists today."', outcome:'S&P 500 gained only +2.1% in 2011 but rallied strongly from 2012. Farmland appreciated steadily.', ticker:'SPX', mktReturn:'+2.1%', returnClass:'pos', status:'mixed', portfolioAlign:true},
+  {expert:'lee', date:'Jan 2011', year:2011, title:'S&P 500 to 1,425 — up 15%+ in 2011', quote:'"We are forecasting S&P 500 to reach 1,425 by year-end 2011. Third year of expansion, historically +21%."', outcome:'S&P 500 closed 2011 at 1,257 — essentially flat (+2.1%). Missed target by 13%.', ticker:'SPX', mktReturn:'+2.1%', returnClass:'pos', status:'wrong', portfolioAlign:true},
+  {expert:'ackman', date:'Feb 2011', year:2011, title:'JC Penney is a cheap stock — board seat taken', quote:'"JC Penney is a cheap stock that should trade meaningfully higher. Strong balance sheet, strong consumer positioning."', outcome:'JCP initially rose but collapsed after the Ron Johnson CEO experiment. Eventually went bankrupt in 2020.', ticker:'JCP', mktReturn:'-65% by 2013', returnClass:'neg', status:'wrong', portfolioAlign:true},
+  {expert:'gundlach', date:'Mar 2011', year:2011, title:'Municipal bonds could collapse 15-20%', quote:'"Sold 55% of my personal muni holdings. This market has the hallmarks of a market that could collapse."', outcome:'Munis did sell off modestly but recovered. No 15-20% collapse occurred.', ticker:'MUB', mktReturn:'Mild selloff', returnClass:'neutral', status:'wrong', portfolioAlign:true},
+  {expert:'gundlach', date:'Jul 2011', year:2011, title:'Rates will stay low for a long time — don\'t fight the Fed', quote:'"It\'s going to be a long time before yields rise. 10-year can\'t stay below 3% without real fear and can\'t get above 4%."', outcome:'10Y ended 2011 at 1.88%. Rates stayed low through 2021. Correct framework.', ticker:'TNX', mktReturn:'10Y fell to 1.88%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'einhorn', date:'May 2011', year:2011, title:'Buy more gold — government lying is a "flashing light"', quote:'"When it becomes serious you have to lie — that is a flashing light directive to buy more gold."', outcome:'Gold peaked at $1,921 in Sep 2011 then fell to $1,050 by 2015. Short-term right, long-term early.', ticker:'GLD', mktReturn:'+28% YTD peak', returnClass:'pos', status:'mixed', portfolioAlign:true},
+  {expert:'einhorn', date:'May 2011', year:2011, title:'Microsoft undervalued — Ballmer must go', quote:'"Ballmer is the biggest overhang on Microsoft\'s stock. The company is deeply undervalued."', outcome:'MSFT flat until Nadella replaced Ballmer in 2014. Then rose 1,200%+. Thesis eventually vindicated.', ticker:'MSFT', mktReturn:'Flat until 2014', returnClass:'neutral', status:'correct', portfolioAlign:true},
+  {expert:'druck', date:'May 2011', year:2011, title:'Technical default on US debt preferable to blank check', quote:'"I\'d rather have a technical default than raise the debt ceiling without reforms. Markets would rally after."', outcome:'Debt ceiling raised in Aug 2011. S&P downgraded US debt. Markets sold off 17% then recovered.', ticker:'SPX', mktReturn:'-17% then recovery', returnClass:'neg', status:'mixed', portfolioAlign:false},
+  {expert:'munster', date:'Jan 2011', year:2011, title:'Apple TV set coming by end of 2012', quote:'"An all-in-one Apple television will arrive by the end of 2012 and transform the living room."', outcome:'Apple never released a TV set. Prediction repeated for years. His most notorious miss.', ticker:'AAPL', mktReturn:'No product launched', returnClass:'neutral', status:'wrong', portfolioAlign:false},
+  {expert:'munster', date:'May 2011', year:2011, title:'Apple dirt cheap at $340 — massive upside', quote:'"At $340, Apple is still dirt cheap. iPhone and iPad growth story is far from over."', outcome:'AAPL rose from $340 to $702 by Sep 2012 (+106%). One of his best calls.', ticker:'AAPL', mktReturn:'+106% to 2012 peak', returnClass:'pos', status:'correct', portfolioAlign:true},
   {expert:'burry', date:'Jan 2017', year:2017, title:'Global financial collapse and WW3 warning', quote:'"I just did the math. Every bit of my logic is telling me the global financial system will collapse."', outcome:'No collapse or WW3 occurred. S&P 500 gained 21.8% in 2017.', ticker:'SPX', mktReturn:'+21.8%', returnClass:'pos', status:'wrong', portfolioAlign:false},
   {expert:'burry', date:'Sep 2019', year:2019, title:'Passive investing bubble - "index funds are the next CDOs"', quote:'"Index fund inflows are now distorting prices for stocks and bonds in much the same way that CDO purchases did for subprime mortgages."', outcome:'No implosion. Passive investing continued growing. Markets rallied 31.5% in 2019.', ticker:'SPX', mktReturn:'+31.5%', returnClass:'pos', status:'wrong', portfolioAlign:false},
   {expert:'burry', date:'Sep 2019', year:2019, title:'Japanese value stocks are undervalued', quote:'"I want to see evidence the company is investing to grow the business, buying back stock."', outcome:'Mixed results. Some positions like Kanamoto rose, others were flat or down.', ticker:'NKY', mktReturn:'Mixed', returnClass:'neutral', status:'mixed', portfolioAlign:true},
@@ -818,19 +821,19 @@ const MATCHUPS = [
 const ANNUAL_RETURNS = {
   burry: {
     fund:   'Scion Asset Mgmt (13F est.)',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [15,    12,   8,    20,   8,    15,    55,   74,   25],
-    public: [-10,   5,   -5,   -8,   -5,    5,   -10,  -8,   -6],
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [8,   15,    12,   8,    20,   8,    15,    55,   74,   25],
+    public: [5,   -10,   5,   -5,   -8,   -5,    5,   -10,  -8,   -6],
     note:   '* Following public = sat in cash / short side based on bearish tweets. Fund 13F has consistently outperformed his public commentary.'
   },
   lee: {
     fund:   'Fundstrat Research Calls',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [22,   -6,   30,   16,   28,   -18,   26,   25,   13],
-    public: [20,   -10,  28,   14,   24,   -22,   22,   22,   10],
-    note:   '* Following public ≈ following Lee\'s SPX targets. 2022 and 2018 BTC misses were significant.'
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [5,   22,   -6,   30,   16,   28,   -18,   26,   25,   13],
+    public: [10,  20,   -10,  28,   14,   24,   -22,   22,   22,   10],
+    note:   '* Following public ≈ following Lee\'s SPX targets. 2011 target of 1,425 missed badly (SPX ended at 1,257).'
   },
   wood: {
     fund:   'ARK Innovation ETF (ARKK)',
@@ -838,15 +841,15 @@ const ANNUAL_RETURNS = {
     spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
     fund_r: [87,    4,   35,  152,  -23,   -67,   68,    8,   35],
     public: [80,    0,   30,  140,  -20,   -70,   60,   -5,    5],
-    note:   '* ARKK is publicly traded - fund = actual ETF return. 2020 was historic (+152%), but 2022 was devastating (-67%).'
+    note:   '* ARKK is publicly traded - fund = actual ETF return. 2020 was historic (+152%), but 2022 was devastating (-67%). No 2011 data (ARKK launched 2014).'
   },
   ackman: {
     fund:   'Pershing Square Capital',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [-4,   -1,   58,   70,   27,    -9,   27,   10,   21],
-    public: [-10,  -5,   50,   60,   20,    10,   22,   12,   14],
-    note:   '* Valeant (-95%) and Herbalife (-$1B loss) were early career disasters. 2019-2020 was a legendary turnaround.'
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [-2,  -4,   -1,   58,   70,   27,    -9,   27,   10,   21],
+    public: [-5,  -10,  -5,   50,   60,   20,    10,   22,   12,   14],
+    note:   '* JC Penney (-65%) and later Valeant (-95%) were early career disasters. 2019-2020 was a legendary turnaround.'
   },
   ives: {
     fund:   'Wedbush Research (model portfolio)',
@@ -854,39 +857,39 @@ const ANNUAL_RETURNS = {
     spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
     fund_r: [25,   -10,  40,   50,   35,   -25,   48,   30,   14],
     public: [20,   -8,   35,   40,   30,   -30,   40,   25,   10],
-    note:   '* Ives is a research analyst; fund = estimated return of top Wedbush picks. Heavily tech-weighted.'
+    note:   '* Ives is a research analyst; fund = estimated return of top Wedbush picks. Heavily tech-weighted. No 2011 data.'
   },
   gundlach: {
     fund:   'DoubleLine Total Return (bond fund)',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [3,     0,    9,    7,    0,   -13,    5,    3,    8],
-    public: [10,    5,   -5,   15,    5,   -10,    0,    0,   15],
-    note:   '* Bond fund returns are modest by design. His value is in macro calls - gold, rates, inflation.'
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [10,  3,     0,    9,    7,    0,   -13,    5,    3,    8],
+    public: [8,   10,    5,   -5,   15,    5,   -10,    0,    0,   15],
+    note:   '* Bond fund returns are modest by design. DoubleLine launched Apr 2010. His value is in macro calls - gold, rates, inflation.'
   },
   einhorn: {
     fund:   'Greenlight Capital',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [1.6, -34.2, 13.8,  5.2, -1.3, 36.6,  22.1,  7.2,  9],
-    public: [-5,  -30,   10,    3,   -5,   30,     8,     5,    8],
-    note:   '* 2018 was Greenlight\'s worst year (-34%). 2022 was historic (+36.6%) driven by bubble basket shorts.'
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [2.9, 1.6, -34.2, 13.8,  5.2, -1.3, 36.6,  22.1,  7.2,  9],
+    public: [5,   -5,  -30,   10,    3,   -5,   30,     8,     5,    8],
+    note:   '* 2011 gold bet peaked at +28% before reversing. 2018 was Greenlight\'s worst year (-34%). 2022 was historic (+36.6%).'
   },
   munster: {
-    fund:   'Deepwater Asset Mgmt (est.)',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [30,   -15,  40,   60,   30,   -20,   55,   40,   20],
-    public: [25,   -12,  35,   50,   25,   -18,   50,   35,   18],
-    note:   '* Munster\'s VC-style tech thesis. Apple TV set prediction was a major miss, but AI/NVDA calls redeemed.'
+    fund:   'Piper Jaffray Research (est.)',
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [28,  30,   -15,  40,   60,   30,   -20,   55,   40,   20],
+    public: [25,  25,   -12,  35,   50,   25,   -18,   50,   35,   18],
+    note:   '* 2011 AAPL call (+106% to 2012 peak) was one of his best. Apple TV set prediction was a major miss, but AI/NVDA calls redeemed.'
   },
   druck: {
     fund:   'Duquesne Family Office',
-    years:  [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
-    spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [20,    8,   25,   15,   25,    -8,   32,   28,   15],
-    public: [15,    5,   20,   -5,   20,   -10,   25,   22,   12],
-    note:   '* Duquesne\'s 30-year track record: ~30% CAGR. AI bet drove 2023-2024. Multiple recession misses 2022-2023.'
+    years:  [2011, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    spx:    [2.1, 21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
+    fund_r: [5,   20,    8,   25,   15,   25,    -8,   32,   28,   15],
+    public: [3,   15,    5,   20,   -5,   20,   -10,   25,   22,   12],
+    note:   '* Closed Duquesne Capital in 2010; ran Family Office from 2011. AI bet drove 2023-2024. Multiple recession misses 2022-2023.'
   },
   black: {
     fund:   'Future Fund (est. EV-focused)',
@@ -894,7 +897,7 @@ const ANNUAL_RETURNS = {
     spx:    [21.8, -4.4, 31.5, 18.4, 26.9, -19.4, 24.2, 23.3, 12],
     fund_r: [20,   -10,  25,   50,   40,   -35,    8,  -10,   10],
     public: [15,   -8,   20,   40,   35,   -30,    5,  -15,    8],
-    note:   '* EV-focused portfolio - volatile, tied closely to TSLA and RIVN performance.'
+    note:   '* EV-focused portfolio - volatile, tied closely to TSLA and RIVN performance. No 2011 data (pre-public commentary era).'
   }
 };
 
