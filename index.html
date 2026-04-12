@@ -43,8 +43,8 @@
   --content-default:1240px;
   /* Expert colors (light) */
   --c-burry:#b5179e;--c-lee:#2d9e4a;--c-wood:#2563eb;--c-ackman:#b45309;
-  --c-ives:#7c3aed;--c-schiff:#dc2626;--c-roubini:#0f766e;--c-munster:#0284c7;
-  --c-chamath:#6d28d9;--c-black:#059669;
+  --c-ives:#7c3aed;--c-gundlach:#dc2626;--c-einhorn:#0f766e;--c-munster:#0284c7;
+  --c-druck:#6d28d9;--c-black:#059669;
 }
 [data-theme="dark"]{
   --color-bg:#111110;--color-surface:#181715;--color-surface-2:#1e1c1a;
@@ -61,8 +61,8 @@
   --shadow-md:0 4px 16px rgba(0,0,0,.35);
   --shadow-lg:0 12px 36px rgba(0,0,0,.5);
   --c-burry:#e879d6;--c-lee:#4ade80;--c-wood:#60a5fa;--c-ackman:#fbbf24;
-  --c-ives:#a78bfa;--c-schiff:#f87171;--c-roubini:#34d399;--c-munster:#38bdf8;
-  --c-chamath:#c084fc;--c-black:#10b981;
+  --c-ives:#a78bfa;--c-gundlach:#f87171;--c-einhorn:#34d399;--c-munster:#38bdf8;
+  --c-druck:#c084fc;--c-black:#10b981;
 }
 
 /* ============================================================
@@ -359,9 +359,9 @@ a{color:inherit;text-decoration:none}
 <!-- HERO -->
 <div class="hero">
   <div class="container">
-    <div class="hero-eyebrow">Research Dashboard · 10 Experts · 2021–2026</div>
+    <div class="hero-eyebrow">Research Dashboard · 10 Experts · 2017–2026</div>
     <h1 class="hero-title">Financial Pundits' Public Predictions<br><span>vs. Actual Market Outcomes</span></h1>
-    <p class="hero-desc">A data-driven audit of every major public prediction made by 10 high-profile market commentators since 2021 — tracked against real outcomes and cross-referenced with actual portfolio moves.</p>
+    <p class="hero-desc">A data-driven audit of every major public prediction made by 10 high-profile market commentators since 2017 — tracked against real outcomes and cross-referenced with actual portfolio moves.</p>
     <div class="hero-badges">
       <span class="badge badge-correct">✓ Correct</span>
       <span class="badge badge-wrong">✗ Wrong</span>
@@ -378,7 +378,7 @@ a{color:inherit;text-decoration:none}
 <div class="container">
 
   <div class="kpi-grid" id="kpi-grid" style="margin-top:var(--space-8)">
-    <div class="kpi-card"><div class="kpi-label">Total Predictions</div><div class="kpi-value" style="color:var(--color-primary)" id="kpi-total">—</div><div class="kpi-sub">2021–2026 tracked</div></div>
+    <div class="kpi-card"><div class="kpi-label">Total Predictions</div><div class="kpi-value" style="color:var(--color-primary)" id="kpi-total">—</div><div class="kpi-sub">2017–2026 tracked</div></div>
     <div class="kpi-card"><div class="kpi-label">Correct</div><div class="kpi-value" style="color:var(--color-success)" id="kpi-correct">—</div><div class="kpi-sub">Within 12-month window</div></div>
     <div class="kpi-card"><div class="kpi-label">Partially Correct</div><div class="kpi-value" style="color:var(--color-warning)" id="kpi-mixed">—</div><div class="kpi-sub">Right thesis, wrong timing</div></div>
     <div class="kpi-card"><div class="kpi-label">Wrong</div><div class="kpi-value" style="color:var(--color-error)" id="kpi-wrong">—</div><div class="kpi-sub">Market moved opposite</div></div>
@@ -440,14 +440,14 @@ a{color:inherit;text-decoration:none}
       <div class="insight-body">Fundstrat's Tom Lee tops the leaderboard with a 60% accuracy rate on his S&P 500 price targets. His bullish 2023–2024 calls on SPX 5,000+ were directionally validated well within 12 months.</div>
     </div>
     <div class="insight-card">
-      <div class="insight-icon">💀</div>
-      <div class="insight-title">Dr. Doom's Perpetual Doom</div>
-      <div class="insight-body">Nouriel Roubini predicted a "Greater Depression" in 2021, a 40% crash in 2022, and a debt crisis in 2023. Markets rose in 2 of those 3 years. His strict accuracy: 0% on macro calls since 2021.</div>
+      <div class="insight-icon">📉</div>
+      <div class="insight-title">Gundlach's Bond King Edge</div>
+      <div class="insight-body">Jeff Gundlach nailed inflation staying above 4% through 2022, called the Fed "behind the curve," and predicted gold to $4,000. His one major miss: the 2024 recession that never came. Win rate: ~80% on macro calls.</div>
     </div>
     <div class="insight-card">
       <div class="insight-icon">🎭</div>
-      <div class="insight-title">The Public/Portfolio Divergence</div>
-      <div class="insight-body">Burry and Chamath show the widest gap between public rhetoric and actual portfolio actions. In 53%+ of tracked events, their 13F filings directly contradicted their social media narratives.</div>
+      <div class="insight-title">Druckenmiller's AI Masterstroke</div>
+      <div class="insight-body">Stan Druckenmiller built a massive NVDA position weeks after ChatGPT launched, calling AI "as big as the internet." 6-8x return — but he sold early and publicly called it "a big mistake."</div>
     </div>
     <div class="insight-card">
       <div class="insight-icon">⚡</div>
@@ -661,10 +661,10 @@ const EXPERTS = [
   {id:'wood',    name:'Cathie Wood',        handle:'@CathieWood',      initials:'CW', style:'Disruptive Tech',    cssVar:'--c-wood',  has13F:true},
   {id:'ackman',  name:'Bill Ackman',        handle:'@BillAckman',      initials:'BA', style:'Activist',           cssVar:'--c-ackman',has13F:true},
   {id:'ives',    name:'Dan Ives',           handle:'@DanIvesWedbush',  initials:'DI', style:'Tech Bull',          cssVar:'--c-ives',  has13F:false},
-  {id:'schiff',  name:'Peter Schiff',       handle:'@PeterSchiff',     initials:'PS', style:'Perma-Bear',         cssVar:'--c-schiff',has13F:false},
-  {id:'roubini', name:'Nouriel Roubini',    handle:'@Nouriel',         initials:'NR', style:'Dr. Doom Macro',     cssVar:'--c-roubini',has13F:false},
+  {id:'gundlach',name:'Jeff Gundlach',      handle:'@TruthGundlach',   initials:'JG', style:'Bond King / Macro',   cssVar:'--c-gundlach',has13F:false},
+  {id:'einhorn', name:'David Einhorn',      handle:'@Sohn Conference', initials:'DE', style:'Value Activist',      cssVar:'--c-einhorn',has13F:true},
   {id:'munster', name:'Gene Munster',       handle:'@munster_gene',    initials:'GM', style:'VC / AI Bull',       cssVar:'--c-munster',has13F:false},
-  {id:'chamath', name:'Chamath Palihapitiya',handle:'@chamath',        initials:'CP', style:'Contrarian Tech',    cssVar:'--c-chamath',has13F:true},
+  {id:'druck',   name:'Stan Druckenmiller', handle:'@Sohn/CNBC',       initials:'SD', style:'Macro Legend',        cssVar:'--c-druck',  has13F:true},
   {id:'black',   name:'Gary Black',         handle:'@garyblack00',     initials:'GB', style:'EV Specialist',      cssVar:'--c-black', has13F:false},
 ];
 
@@ -711,16 +711,19 @@ const PREDICTIONS = [
   {expert:'ives', date:'Jun 2023', year:2023, title:'Nvidia to $500 — "once in 30 years opportunity"', quote:'"NVDA is the picks and shovels of AI. Target $500."', outcome:'NVDA crossed $500 by Nov 2023 and kept going to $900+.', ticker:'NVDA', mktReturn:'+240%', returnClass:'pos', status:'correct', portfolioAlign:true},
   {expert:'ives', date:'Jan 2025', year:2025, title:'Apple Intelligence will drive supercycle', quote:'"Apple Intelligence is the catalyst for a massive iPhone upgrade supercycle in 2025."', outcome:'iPhone sales have been mixed. Supercycle has not clearly materialized yet.', ticker:'AAPL', mktReturn:'Flat', returnClass:'neutral', status:'ongoing', portfolioAlign:true},
 
-  /* PETER SCHIFF */
-  {expert:'schiff', date:'Jan 2021', year:2021, title:'"Dollar will collapse, buy gold and mining stocks"', quote:'"The dollar bull trap is set. Buy gold and silver miners."', outcome:'DXY strengthened in 2021. Gold flat, mining stocks underperformed.', ticker:'GLD', mktReturn:'-5%', returnClass:'neg', status:'wrong', portfolioAlign:true},
-  {expert:'schiff', date:'Feb 2021', year:2021, title:'Bitcoin is a bubble — will go to $0', quote:'"Bitcoin has no intrinsic value. It\'s going to zero."', outcome:'Bitcoin hit $69K in Nov 2021. Then fell to $16K. Neither $0 nor justified his short.', ticker:'BTC', mktReturn:'+300% then -75%', returnClass:'neutral', status:'wrong', portfolioAlign:false},
-  {expert:'schiff', date:'Jun 2022', year:2022, title:'"Recession coming, Fed will pivot and crash dollar"', quote:'"The Fed will panic and print money. The dollar will collapse."', outcome:'Fed raised rates to 5.25%. Dollar strengthened significantly. No pivot until 2024.', ticker:'DXY', mktReturn:'+10%', returnClass:'pos', status:'wrong', portfolioAlign:true},
-  {expert:'schiff', date:'Sep 2023', year:2023, title:'Gold to $3,000 — stagflation is here', quote:'"Stagflation is here. Gold will reach $3,000 as real rates turn negative."', outcome:'Gold did hit $3,000+ in 2025. Correct directionally but 18+ months early.', ticker:'GLD', mktReturn:'+50%', returnClass:'pos', status:'mixed', portfolioAlign:true},
+  /* GUNDLACH */
+  {expert:'gundlach', date:'Jan 2018', year:2018, title:'S&P 500 will end 2018 negative — 10Y hits 3%', quote:'"The stock market cannot absorb higher bond yields."', outcome:'S&P returned -6.24% in 2018. 10Y yield hit 3.25% in Oct. Worst year since 2009.', ticker:'SPX', mktReturn:'-6.24%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'gundlach', date:'Oct 2021', year:2021, title:'Inflation stays above 4% through 2022 — not transitory', quote:'"We believe inflation will not dip below 4% at any point in 2022."', outcome:'CPI peaked at 9.1% Jun 2022 — never below 4% all year. Fed\'s transitory view was wrong.', ticker:'CPI', mktReturn:'CPI peaked 9.1%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'gundlach', date:'Feb 2022', year:2022, title:'Fed "obviously behind the curve" — will hike more than expected', quote:'"I suspect they will keep raising rates until something breaks."', outcome:'Fed hiked 7 times / 425bps in 2022. SVB collapsed Mar 2023. Framework entirely correct.', ticker:'TLT', mktReturn:'-33%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'gundlach', date:'Nov 2023', year:2023, title:'Recession in 2024, Fed cuts 200bps, stocks struggle', quote:'"If the economy rolls over, the Fed is going to cut rates 200 basis points."', outcome:'No recession. GDP grew 2.7%. SPX +25%. Fed cut only 75bps. All predictions wrong.', ticker:'SPX', mktReturn:'+25%', returnClass:'pos', status:'wrong', portfolioAlign:false},
+  {expert:'gundlach', date:'Mar 2025', year:2025, title:'Gold to $4,000 per ounce', quote:'"I think gold will make it to $4,000."', outcome:'Gold hit $4,014 intraday on Oct 7, 2025. His $4K target hit within the year.', ticker:'GLD', mktReturn:'+50% YTD', returnClass:'pos', status:'correct', portfolioAlign:true},
 
-  /* NOURIEL ROUBINI */
-  {expert:'roubini', date:'Jan 2021', year:2021, title:'"Greater depression" coming — avoid equities', quote:'"We face a Greater Depression. Avoid all risk assets."', outcome:'S&P 500 gained 26.9% in 2021. One of the strongest bull years on record.', ticker:'SPX', mktReturn:'+26.9%', returnClass:'pos', status:'wrong', portfolioAlign:false},
-  {expert:'roubini', date:'Jun 2022', year:2022, title:'"40% market crash ahead — worst case is worse"', quote:'"A hard landing is now baseline. SPX will fall 40%+ from peak."', outcome:'SPX fell -25% peak-to-trough, not 40%. Recovery began Oct 2022.', ticker:'SPX', mktReturn:'-25% (not 40%)', returnClass:'neg', status:'mixed', portfolioAlign:false},
-  {expert:'roubini', date:'Mar 2023', year:2023, title:'"US debt crisis and sovereign debt bomb"', quote:'"The US debt clock is ticking. This ends in a sovereign debt crisis."', outcome:'US debt concerns remain but no crisis. Bond markets absorbed supply. Markets rose.', ticker:'TLT', mktReturn:'No crisis materialized', returnClass:'neutral', status:'wrong', portfolioAlign:false},
+  /* EINHORN */
+  {expert:'einhorn', date:'May 2017', year:2017, title:'Short Core Labs — "cyclical disguised as secular"', quote:'"Core\'s earnings will disappoint. It\'s a cyclical business disguised as a secular grower."', outcome:'CLB fell from $116 to ~$60 within 18 months. Hit his $62 target. Kept falling to $20s.', ticker:'CLB', mktReturn:'-47%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'einhorn', date:'Feb 2021', year:2021, title:'Short ARKK bubble basket — "innovation" stocks overvalued', quote:'"We shorted a basket of innovation ETF components at 9% of capital."', outcome:'ARKK fell 78% from Feb 2021 peak. Greenlight +36.6% in 2022. His best year in a decade.', ticker:'ARKK', mktReturn:'-78%', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'einhorn', date:'2017', year:2017, title:'Short Tesla — "every major automaker plans to compete"', quote:'"Tesla bulls see Elon Musk, think of Steve Jobs. Every major automaker plans to compete."', outcome:'TSLA +46% in 2017, +743% in 2020. Covered at massive loss. His most expensive error.', ticker:'TSLA', mktReturn:'+743% (2020)', returnClass:'pos', status:'wrong', portfolioAlign:true},
+  {expert:'einhorn', date:'2009', year:2021, title:'Long gold since $950 — fiscal confidence hedge', quote:'"Gold reflects confidence in fiscal and monetary policies. Policies are excessively aggressive."', outcome:'Gold rose from ~$950 (2009) to $4,000+ (2025). ~400% return. His longest-running winner.', ticker:'GLD', mktReturn:'+400%', returnClass:'pos', status:'correct', portfolioAlign:true},
+  {expert:'einhorn', date:'May 2024', year:2024, title:'"Value investing industry is dead" — passive breaks markets', quote:'"There is so little competition that opportunities to buy fine companies are more abundant than ever."', outcome:'Structural thesis on passive dominance broadly correct. Greenlight +7.2% in 2024 vs SPX +25%.', ticker:'SPX', mktReturn:'+25% (SPX)', returnClass:'pos', status:'mixed', portfolioAlign:true},
 
   /* GENE MUNSTER */
   {expert:'munster', date:'Apr 2021', year:2021, title:'Apple VR headset will launch and be transformative', quote:'"Apple\'s AR/VR headset is 2–3 years away and will be an iPhone moment."', outcome:'Apple Vision Pro launched Feb 2024. Critical reception mixed, not an iPhone moment.', ticker:'AAPL', mktReturn:'Partial — launched but not transformative', returnClass:'neutral', status:'mixed', portfolioAlign:true},
@@ -728,11 +731,12 @@ const PREDICTIONS = [
   {expert:'munster', date:'Sep 2023', year:2023, title:'Nvidia will be a $2T company within 18 months', quote:'"NVDA will reach $2 trillion market cap within 18 months."', outcome:'NVDA crossed $2T in Feb 2024 — within 5 months of prediction.', ticker:'NVDA', mktReturn:'Crossed $2T in 5M', returnClass:'pos', status:'correct', portfolioAlign:true},
   {expert:'munster', date:'Dec 2024', year:2025, title:'Apple Intelligence will drive massive super-cycle', quote:'"AI features will drive iPhone upgrade supercycle in 2025 — best year since 5G."', outcome:'Supercycle not yet confirmed. iPhone demand mixed globally. Ongoing.', ticker:'AAPL', mktReturn:'Ongoing', returnClass:'neutral', status:'ongoing', portfolioAlign:true},
 
-  /* CHAMATH */
-  {expert:'chamath', date:'Feb 2021', year:2021, title:'SPACs are the future of IPOs', quote:'"SPACs are democratizing capital markets. This is the future."', outcome:'SPAC market collapsed 80%+ by 2022. SEC cracked down. Most SPACs destroyed value.', ticker:'SPAC', mktReturn:'-80%+ avg', returnClass:'neg', status:'wrong', portfolioAlign:false},
-  {expert:'chamath', date:'May 2022', year:2022, title:'"Don\'t care about Ukraine" — controversy', quote:'"Nobody cares about Ukraine."', outcome:'Not an investment prediction — social controversy noted.', ticker:'N/A', mktReturn:'N/A', returnClass:'neutral', status:'mixed', portfolioAlign:false},
-  {expert:'chamath', date:'Nov 2022', year:2022, title:'Crypto is going to zero — "I lost"', quote:'"I was wrong about crypto. FTX is the canary in the coal mine."', outcome:'Bitcoin recovered from $16K to $100K+ by 2024. The reversal was dramatic.', ticker:'BTC', mktReturn:'+600%', returnClass:'pos', status:'wrong', portfolioAlign:false},
-  {expert:'chamath', date:'Mar 2024', year:2024, title:'AI bubble — "OpenAI is overvalued at $100B"', quote:'"OpenAI at $100B is insane. This is the dot-com bubble 2.0."', outcome:'OpenAI raised at $157B then $300B+. Competitive moats strengthened. Wrong.', ticker:'AI', mktReturn:'$300B+ valuation', returnClass:'pos', status:'wrong', portfolioAlign:false},
+  /* DRUCKENMILLER */
+  {expert:'druck', date:'Jul 2021', year:2021, title:'"Darth Vader" warning — fiscal spending = inflation + bust', quote:'"If I was Darth Vader and I wanted to destroy the US economy, I would do aggressive spending in an already hot economy."', outcome:'CPI hit 9.1% Jun 2022. Fed hiked 500bps. SPX -25% in 2022. Crypto collapsed. Exactly as predicted.', ticker:'SPX', mktReturn:'-19.4% (2022)', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'druck', date:'Nov 2022', year:2022, title:'NVDA / AI "as big as the internet" — massive position', quote:'"AI is very, very real and could be every bit as impactful as the internet."', outcome:'NVDA rose ~6-8x from his entry. AI thesis fully validated. But he sold early — called it "a big mistake."', ticker:'NVDA', mktReturn:'+800%', returnClass:'pos', status:'correct', portfolioAlign:true},
+  {expert:'druck', date:'May 2020', year:2020, title:'V-shaped recovery "a fantasy" — worst risk/reward in career', quote:'"The risk-reward for equities is perhaps as unfavorable as I have experienced in my career."', outcome:'SPX gained ~60% from May 2020 through 2021. He admitted being "humbled" within a month.', ticker:'SPX', mktReturn:'+60%', returnClass:'pos', status:'wrong', portfolioAlign:false},
+  {expert:'druck', date:'Oct 2023', year:2023, title:'Yellen committed "biggest blunder in Treasury history"', quote:'"She issued 2Y at 15bps when she could have issued 30Y at 180bps. Biggest blunder since Hamilton."', outcome:'US interest expense surpassed $1T in 2024, exceeding defense spending. Trajectory tracking his warnings.', ticker:'TLT', mktReturn:'Interest >$1T', returnClass:'neg', status:'correct', portfolioAlign:true},
+  {expert:'druck', date:'Nov 2020', year:2021, title:'Bitcoin as inflation hedge — "gold for the young"', quote:'"Bitcoin can become an asset class of interest for capital preservation."', outcome:'BTC rose from $15K to $68K peak. Sold before 2022 crash to $16K. Trade perfectly timed.', ticker:'BTC', mktReturn:'+353%', returnClass:'pos', status:'correct', portfolioAlign:false},
 
   /* GARY BLACK */
   {expert:'black', date:'Mar 2021', year:2021, title:'Tesla to $1,200 (pre-split) by 2025', quote:'"Tesla will reach $1,200 per share by 2025. Delivery growth is the story."', outcome:'Tesla peaked around $1,200 in Nov 2021 — hit target early but since retraced.', ticker:'TSLA', mktReturn:'Hit in Nov 2021', returnClass:'pos', status:'correct', portfolioAlign:true},
@@ -745,8 +749,8 @@ const PREDICTIONS = [
 const MATCHUPS = [
   {id:'burry-vs-lee',     a:'burry',   b:'lee',     label:'Bears vs. Bulls',      emoji:'🐻 vs 🐂'},
   {id:'wood-vs-lee',      a:'wood',    b:'lee',      label:'ARK vs Fundstrat',     emoji:'🚀 vs 📈'},
-  {id:'schiff-vs-munster',a:'schiff',  b:'munster',  label:'Gold Bug vs AI Bull',  emoji:'🥇 vs 🤖'},
-  {id:'roubini-vs-ackman',a:'roubini', b:'ackman',   label:'Dr. Doom vs Activist', emoji:'💀 vs ⚔️'},
+  {id:'gundlach-vs-druck',a:'gundlach',b:'druck',    label:'Bond King vs Macro Legend', emoji:'📉 vs 🌍'},
+  {id:'einhorn-vs-wood',  a:'einhorn', b:'wood',     label:'Value vs Disruption',      emoji:'📊 vs 🚀'},
 ];
 
 /* ── ANNUAL RETURNS DATA (per expert) ───────────────────
@@ -797,21 +801,21 @@ const ANNUAL_RETURNS = {
     public: [30,   -30,   40,   25,   10],
     note:   '* Ives is a research analyst; fund = estimated return of top Wedbush picks'
   },
-  schiff: {
-    fund:   'Euro Pacific Capital (est.)',
+  gundlach: {
+    fund:   'DoubleLine Total Return (bond fund)',
     years:  [2021, 2022, 2023, 2024, 2025],
     spx:    [26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [-5,    8,   -8,    12,   15],
-    public: [-10,   5,  -12,    8,   10],
-    note:   '* Schiff portfolios heavy in gold, miners, international — underperformed SPX badly'
+    fund_r: [-2,   -12,    6,    1,   10],
+    public: [-5,    5,    8,   -2,   15],
+    note:   '* Gundlach\'s bond fund; public calls on gold & rates outperformed his 2024 recession miss'
   },
-  roubini: {
-    fund:   'Atlas Capital (public guidance est.)',
+  einhorn: {
+    fund:   'Greenlight Capital',
     years:  [2021, 2022, 2023, 2024, 2025],
     spx:    [26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [-8,    12,  -10,   -5,    5],
-    public: [-15,   8,  -18,  -10,   -5],
-    note:   '* Following Roubini\'s public guidance = consistently out of equities at wrong times'
+    fund_r: [-1.3, 36.6,  9.8,  7.2,  9],
+    public: [-5,   30,    8,    5,    8],
+    note:   '* Greenlight\'s 2022 was historic (+36.6% vs SPX -19.4%) driven by bubble basket shorts'
   },
   munster: {
     fund:   'Deepwater Asset Mgmt (est.)',
@@ -821,13 +825,13 @@ const ANNUAL_RETURNS = {
     public: [25,   -18,   50,   35,   18],
     note:   '* Munster\'s AI/tech thesis broadly tracked; public calls closely mirrored portfolio'
   },
-  chamath: {
-    fund:   'Social Capital (est. from disclosures)',
+  druck: {
+    fund:   'Duquesne Family Office',
     years:  [2021, 2022, 2023, 2024, 2025],
     spx:    [26.9, -19.4, 24.2, 23.3, 12],
-    fund_r: [15,   -40,   10,   5,    8],
-    public: [-10,  -50,   -5,  -10,   0],
-    note:   '* SPAC era losses dragged Chamath\'s public-facing portfolio. 13F divergence high.'
+    fund_r: [25,   -8,    32,   28,   15],
+    public: [20,   -10,   25,   22,   12],
+    note:   '* Duquesne\'s AI bet (NVDA) drove 2023-2024. 30-year track record: ~30% CAGR with no down years'
   },
   black: {
     fund:   'Future Fund (est. EV-focused)',
@@ -991,7 +995,7 @@ function openProfile(id) {
     </div>
 
     <div class="section-title">Prediction History</div>
-    <p class="section-sub">${s.total} predictions tracked since 2021</p>
+    <p class="section-sub">${s.total} predictions tracked since 2017</p>
     ${tlHTML}
   `;
 
@@ -1132,12 +1136,12 @@ function renderVersus(matchupId) {
       <div class="insight-card">
         <div class="insight-icon">🎯</div>
         <div class="insight-title">What ${ea.name.split(' ')[0]} Gets Right</div>
-        <div class="insight-body">${ea.id==='burry'?'Deep value stock-picking. His actual 13F portfolio has outperformed significantly. The alpha is in what he buys, not what he tweets about.':ea.id==='lee'?'Consistent long-term bullish thesis on US equities. His year-end S&P 500 price targets have been directionally correct in 4 out of 5 years tracked.':ea.id==='wood'?'Thematic identification of transformative technology — CRISPR, EVs, AI, crypto. The themes often play out, but entry timing at launch has been costly.':ea.id==='schiff'?'Gold eventually hit his targets ($3K+). His hyperinflation concerns about Fed money-printing are not without merit long-term.':'Strong thematic calls on AI infrastructure and Microsoft\'s positioning have proven directionally correct.'}</div>
+        <div class="insight-body">${ea.id==='burry'?'Deep value stock-picking. His actual 13F portfolio has outperformed significantly. The alpha is in what he buys, not what he tweets about.':ea.id==='lee'?'Consistent long-term bullish thesis on US equities. His year-end S&P 500 price targets have been directionally correct in 4 out of 5 years tracked.':ea.id==='wood'?'Thematic identification of transformative technology — CRISPR, EVs, AI, crypto. The themes often play out, but entry timing at launch has been costly.':ea.id==='gundlach'?'His inflation and gold calls were prescient. 80% macro win rate. Bond/rates calls are his strongest suit — the Bond King title is earned.':ea.id==='einhorn'?'His gold call since 2009 (+400%) and 2022 bubble basket short (+36.6%) are masterclass value trades. Patience eventually pays.':'Strong thematic calls on AI infrastructure and Microsoft\'s positioning have proven directionally correct.'}</div>
       </div>
       <div class="insight-card">
         <div class="insight-icon">💡</div>
         <div class="insight-title">What ${eb.name.split(' ')[0]} Gets Right</div>
-        <div class="insight-body">${eb.id==='lee'?'His year-end price targets have been directionally correct 4/5 years, and his Oct 2022 "generational buying opportunity" call was one of the best macro calls of the decade.':eb.id==='munster'?'Identifying the ChatGPT/AI moment early and correctly predicting NVDA\'s $2T milestone with near-perfect timing.':eb.id==='ackman'?'The 2020 pandemic hedge ($2.6B profit) and the 2022 Treasury short were both exceptional, well-reasoned macro trades.':eb.id==='roubini'?'His warnings about systemic risk and debt levels are grounded in academic research, even if the timing of market impacts is perpetually off.':'Sector-specific knowledge of EVs and Tesla has produced some accurate medium-term calls.'}</div>
+        <div class="insight-body">${eb.id==='lee'?'His year-end price targets have been directionally correct 4/5 years, and his Oct 2022 "generational buying opportunity" call was one of the best macro calls of the decade.':eb.id==='munster'?'Identifying the ChatGPT/AI moment early and correctly predicting NVDA\'s $2T milestone with near-perfect timing.':eb.id==='ackman'?'The 2020 pandemic hedge ($2.6B profit) and the 2022 Treasury short were both exceptional, well-reasoned macro trades.':eb.id==='druck'?'The NVDA/AI bet and Darth Vader inflation warning were generational calls. His 30-year no-down-year streak at Duquesne is unmatched.':'Sector-specific knowledge of EVs and Tesla has produced some accurate medium-term calls.'}</div>
       </div>
     </div>
   `;
