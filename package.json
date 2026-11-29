@@ -1,0 +1,9 @@
+{
+  "name": "alphaaudit",
+  "private": true,
+  "type": "module",
+  "description": "Static audit of celebrity investor predictions.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
