@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "experts": [
+    {
+      "id": "burry",
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "initials": "MB",
+      "style": "Bearish/Contrarian",
+      "cssVar": "--c-burry",
+      "has13F": true
+    },
+    {
+      "id": "lee",
+      "name": "Tom Lee",
+      "handle": "@TomLeeUSA",
+      "initials": "TL",
+      "style": "Perma-Bull",
+      "cssVar": "--c-lee",
+      "has13F": false
+    },
+    {
+      "id": "wood",
+      "name": "Cathie Wood",
+      "handle": "@CathieWood",
+      "initials": "CW",
+      "style": "Disruptive Tech",
+      "cssVar": "--c-wood",
+      "has13F": true
+    },
+    {
+      "id": "ackman",
+      "name": "Bill Ackman",
+      "handle": "@BillAckman",
+      "initials": "BA",
+      "style": "Activist",
+      "cssVar": "--c-ackman",
+      "has13F": true
+    },
+    {
+      "id": "ives",
+      "name": "Dan Ives",
+      "handle": "@DanIvesWedbush",
+      "initials": "DI",
+      "style": "Tech Bull",
+      "cssVar": "--c-ives",
+      "has13F": false
+    },
+    {
+      "id": "gundlach",
+      "name": "Jeff Gundlach",
+      "handle": "@TruthGundlach",
+      "initials": "JG",
+      "style": "Bond King / Macro",
+      "cssVar": "--c-gundlach",
+      "has13F": false
+    },
+    {
+      "id": "einhorn",
+      "name": "David Einhorn",
+      "handle": "@Sohn Conference",
+      "initials": "DE",
+      "style": "Value Activist",
+      "cssVar": "--c-einhorn",
+      "has13F": true
+    },
+    {
+      "id": "munster",
+      "name": "Gene Munster",
+      "handle": "@munster_gene",
+      "initials": "GM",
+      "style": "VC / AI Bull",
+      "cssVar": "--c-munster",
+      "has13F": false
+    },
+    {
+      "id": "druck",
+      "name": "Stan Druckenmiller",
+      "handle": "@Sohn/CNBC",
+      "initials": "SD",
+      "style": "Macro Legend",
+      "cssVar": "--c-druck",
+      "has13F": true
+    },
+    {
+      "id": "black",
+      "name": "Gary Black",
+      "handle": "@garyblack00",
+      "initials": "GB",
+      "style": "EV Specialist",
+      "cssVar": "--c-black",
+      "has13F": false
+    }
+  ]
+}
